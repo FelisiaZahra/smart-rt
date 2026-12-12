@@ -12,7 +12,7 @@
 
     <p>
         Informasi terbaru mengenai kegiatan dan agenda
-        lingkungan RT 005 / RW 003.
+        lingkungan RT 01 / RW 12.
     </p>
 
     @forelse ($pengumuman as $item)
