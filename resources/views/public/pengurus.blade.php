@@ -14,7 +14,9 @@
     <div class="dashboard-grid" style="margin-top: 28px;">
         @forelse ($pengurus as $orang)
             <article class="panel">
-                <div class="avatar">{{ $orang->inisial }}</div>
+                <div class="avatar">
+                    <i class="bi bi-person-fill"></i>
+                </div>
                 <p class="official-role">{{ $orang->jabatan }}</p>
                 <h3>{{ $orang->nama }}</h3>
 
